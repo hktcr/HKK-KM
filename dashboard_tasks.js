@@ -12885,7 +12885,11 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt E-kriteriet ('E beroende på hur ni förklarar') med: 'Eleven kan förklara att effektiv ränta inkluderar alla kostnader för ett lån.'",
+      "Ersätt C-kriteriet (tomt) med: 'Eleven kan ge exempel på vad som ingår i effektiv ränta (t.ex. avi-avgifter, uppläggningsavgift).'",
+      "Lägg till A-kriterium: 'Eleven jämför nominell och effektiv ränta och resonerar om varför effektiv ränta är viktig att använda.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -12907,7 +12911,11 @@ const tasks = [
       "Kriterier: Tomt",
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt det tomma E-kriteriet med: 'Eleven kan ge minst 3 goda råd för hygien i köket (t.ex. tvätta händer, håll isär kött och grönsaker).'",
+      "Lägg till C-kriterium: 'Eleven kan förklara varför råden är viktiga ur ett livsmedelssäkerhetsperspektiv.'",
+      "Ta bort sidreferensen 's.71' och förmulera exempelsvar som är självständigt."
+    ],
     "warnings": [
       "Läroboksref: \"s.71\" — copyright-risk"
     ],
@@ -12964,7 +12972,11 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel på [frågans ämne].'",
+      "Lägg till C-kriterium: 'Eleven kan ge flera exempel och förklara samband.'",
+      "Se över att A-kriteriet beskriver välgrundade resonemang."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13023,7 +13035,11 @@ const tasks = [
     "issues": [
       "E/C: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium: 'Eleven kan förklara att effektiv ränta visar hela kostnaden för ett lån.'",
+      "Se över C-kriteriet - det ger nu svaret istället för att beskriva kvalitetsförväntningar.",
+      "Lägg till A-kriterium för fördjupade resonemang om räntekostnader."
+    ],
     "warnings": [
       "Kriterier: Krit = svar"
     ],
@@ -13105,7 +13121,11 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium: 'Eleven kan nämna tre försäkringar.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara vad minst två av försäkringarna innebär.'",
+      "Ändra A-kriteriet från 'Hem/trafik/olycksfall' (som är svaret) till: 'Eleven förklarar alla tre försäkringarna och motiverar varför de är bra att ha.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13124,7 +13144,11 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra konkret A-kriterium! Lägg till E: 'Eleven kan beskriva minst två steg i förloppet (t.ex. påminnelse, inkasso).'",
+      "Lägg till C: 'Eleven kan beskriva hela förloppet från obetald räkning till konsekvenser.'",
+      "Överväg exempelsvar som visar kvalitetsskillnader."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13144,7 +13168,12 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra scenariofråga! Ersätt 'Lag mm' med konkreta kriterier:",
+      "E: 'Eleven kan ange ett krav eleven kan ställa (t.ex. reklamation, reparation).'",
+      "C: 'Eleven kan förklara reklamationsrätt och ångerrätt med korrekta tidsramar.'",
+      "A: 'Eleven resonerar om skillnader i rättigheter beroende på köpsituation och varans ålder.'"
+    ],
     "warnings": [
       "Kriterier: \"Lag mm\" otydligt"
     ],
@@ -13166,7 +13195,12 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra scenariofråga! Ersätt 'Lag mm' med konkreta kriterier:",
+      "E: 'Eleven kan svara ja/nej med enkel motivering.'",
+      "C: 'Eleven kan förklara vad som gäller vid försenad leverans enligt konsumentköplagen.'",
+      "A: 'Eleven resonerar om rättigheter vid dröjsmål och nämner hävning vid väsentlig betydelse.'"
+    ],
     "warnings": [
       "Kriterier: \"Lag mm\""
     ],
@@ -13290,7 +13324,12 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A poäng"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra kriteriestruktur men fel placerad! Separera till tre nivåer:",
+      "E: 'Eleven beskriver de viktigaste stegen för stekning.'",
+      "C: 'Eleven beskriver alla steg i rätt ordning.'",
+      "A: 'Eleven beskriver alla steg och förklarar varför varje steg är viktigt.'"
+    ],
     "warnings": [
       "Kriterier: Blandar E och A"
     ],
@@ -13351,7 +13390,11 @@ const tasks = [
     "issues": [
       "Alternativ: Tomma (0t)"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till fler svarsalternativ (minst 4) för ökad reliabilitet.",
+      "Kontrollera att alla alternativ har synligt innehåll (tomma alternativ rapporterade).",
+      "Överväg att lägga till C/A-nivåer med svårare frågor om 'varför'."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13368,7 +13411,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: Del 1 endast 2"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till fler alternativ (minst 4) för ökad reliabilitet.",
+      "⚠️ Ta bort olämplig distraktor 'Coola vapen' - byt till relevant felaktigt alternativ.",
+      "Överväg att lägga till C/A-nivåer med mer komplexa frågor."
+    ],
     "warnings": [
       "Distraktor: \"Coola vapen\" — olämplig"
     ],
@@ -13556,7 +13603,11 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra scenario! Men kriterierna nämner 'E-D' istället för E/C/A.",
+      "Lägg till E-kriterium och C-kriterium för progression.",
+      "Korrigera beteckningen till Lgr22 (E/C/A)."
+    ],
     "warnings": [
       "Kriterier: Konstigt — nämner E-D"
     ],
@@ -13575,7 +13626,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Möjlig dublett av 530933 - överväg att slå samman eller ta bort.",
+      "Om den behålls: Lägg till E/C-kriterier för progression."
+    ],
     "warnings": [
       "Dublett?: Liknande 530933"
     ],
@@ -13615,7 +13669,11 @@ const tasks = [
     "issues": [
       "Exempelsvar: Saknas"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till exempelsvar som visar förväntad kvalitet.",
+      "Kriterierna blandar E/C/A i ett - separera till tre nivåer.",
+      "Överväg att lägga till C/A-poäng (nu endast E=4)."
+    ],
     "warnings": [
       "Kriterier: Blandar E/C/A i ett",
       "E-only: E=4 men inga C/A-poäng"
@@ -13691,7 +13749,10 @@ const tasks = [
     "issues": [
       "Kriterier: Del 2 \".\""
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt det tomma kriteriet i del 2 ('.') med konkret beskrivning.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13706,7 +13767,11 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Informationsblock med endast A-nivå - se över kriterierna.",
+      "Lägg till E-kriterium för grundläggande förståelse.",
+      "Lägg till C-kriterium för fördjupning."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -13725,7 +13790,11 @@ const tasks = [
       "Exempelsvar: Ja"
     ],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Stor uppgift (E=12)! Överväg att lägga till C/A-nivåer för progression.",
+      "Ta bort sidreferensen 's.119-122' för att undvika copyright-risk.",
+      "Omformulera exempelsvar så det är självständigt."
+    ],
     "warnings": [
       "Läroboksref: **\"s.119–122\"**",
       "E-only: E=12 (stor uppgift)"
@@ -13885,7 +13954,11 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium för grundläggande förståelse.",
+      "Lägg till A-kriterium för fördjupade resonemang.",
+      "Ta bort extern referens i kriterierna."
+    ],
     "warnings": [
       "Kriterier: Extern referens"
     ],
@@ -13904,7 +13977,10 @@ const tasks = [
     "issues": [
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt det tomma/trasiga kriteriet med konkret beskrivning.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -13921,7 +13997,10 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Se över kriterierna som är markerade som trasiga.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -13942,7 +14021,10 @@ const tasks = [
     "issues": [
       "C/A kriterier: **\".\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra MCQ med 5 alternativ! Ersätt C/A-kriterierna som är tomma ('.').",
+      "Ange konkret vad som skiljer E, C och A-nivå åt."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13960,7 +14042,10 @@ const tasks = [
       "Kriterier: **TOMT**",
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 Ersätt det tomma kriteriet med konkret beskrivning.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -13977,7 +14062,9 @@ const tasks = [
       "Möjliggör fördjupade resonemang"
     ],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Saknar E-nivå - lägg till E-kriterium för grundläggande förståelse."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14013,7 +14100,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium för grundläggande förståelse.",
+      "Lägg till A-kriterium för fördjupning."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14030,7 +14120,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "MCQ med endast 2 alternativ ger låg reliabilitet (50% gissningschans).",
+      "Lägg till minst 2 ytterligare alternativ."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14047,7 +14140,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "MCQ med endast 2 alternativ - lägg till fler.",
+      "Överväg C/A-nivåer."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14064,7 +14160,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "MCQ med endast 2 alternativ - lägg till fler.",
+      "⚠️ Möjlig dublett av 592535 - överväg borttagning."
+    ],
     "warnings": [
       "Dublett?: Liknande 592535"
     ],
@@ -14085,7 +14184,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra faktainnehåll! Men endast 2 alternativ ger låg reliabilitet.",
+      "Lägg till fler alternativ och överväg C/A-nivåer."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14105,7 +14207,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra scenario! Men endast 2 alternativ ger låg reliabilitet.",
+      "Lägg till fler alternativ."
+    ],
     "warnings": [
       "Längdbalans: Korrekt längst (80 vs 69)"
     ],
@@ -14126,7 +14231,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium för grundläggande förståelse.",
+      "Lägg till A-kriterium för fördjupad analys."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14161,7 +14269,9 @@ const tasks = [
       "Möjliggör fördjupade resonemang"
     ],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Bra E/C-progression! Överväg att lägga till A-kriterium för fördjupad analys."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14220,7 +14330,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium och A-kriterium för progression.",
+      "Kriteriet ger svaret istället för kvalitetsbeskrivning - omformulera."
+    ],
     "warnings": [
       "Kriterier: Svar i kriterium"
     ],
@@ -14260,7 +14373,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium för grundläggande förståelse.",
+      "Lägg till A-kriterium för fördjupade resonemang."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14298,7 +14414,10 @@ const tasks = [
     "issues": [
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt det tomma/trasiga kriteriet med konkret beskrivning.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -14317,7 +14436,10 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E- och A-kriterier.",
+      "Poängsystemet i kriterierna bör ersättas med kvalitetsbeskrivningar."
+    ],
     "warnings": [
       "Kriterier: Poängsystem"
     ],
@@ -14336,7 +14458,9 @@ const tasks = [
     "issues": [
       "E/C/A: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Lägg till E-kriterium och A-kriterium för progression."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14412,7 +14536,10 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "MCQ med endast 2 alternativ ger 50% gissningschans.",
+      "Lägg till minst 2 ytterligare alternativ."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14429,7 +14556,10 @@ const tasks = [
     "issues": [
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ersätt det tomma/trasiga kriteriet med konkret beskrivning.",
+      "Lägg till C/A-kriterier för progression."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -14511,7 +14641,10 @@ const tasks = [
       "Exempelsvar: Ja"
     ],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Bra E/C/A-uppgift! Men ta bort sidreferensen 'S 114-119' för att undvika copyright-risk.",
+      "Förtydliga kriterierna - 'begrepp' och 'resonemang' är vaga."
+    ],
     "warnings": [
       "Läroboksref: **\"S 114-119\"**",
       "Kriterier: Vaga (\"begrepp\", \"resonemang\")"
@@ -14565,7 +14698,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Endast 2 alternativ ger 50% gissningschans - lägg till minst 2 till (t.ex. 'För att slippa betala hyra', 'För att banken kräver det').",
+      "Det felaktiga alternativet är för uppenbart - gör distraktorerna mer trovärdiga.",
+      "Överväg en fritextföljdfråga för C/A: 'Ge exempel på olika typer av försäkringar och förklara deras syfte.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14583,7 +14720,13 @@ const tasks = [
       "E/C/A: Endast A",
       "Exempelsvar: Saknas"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra relevant fråga om snabblån! Skapa progression med tre nivåer:",
+      "E: 'Eleven kan nämna minst två negativa saker med snabblån (t.ex. hög ränta, skuldfälla).'",
+      "C: 'Eleven kan nämna tre negativa saker och förklara vad de kan leda till.'",
+      "A: 'Eleven resonerar om hur snabblån påverkar både individen och samhället.'",
+      "Lägg till exempelsvar: 'Hög ränta, betalningsanmärkning, skuldsättning som leder till kronofogden, stress och oro.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14645,7 +14788,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Sant/Falskt = 50% gissningschans. Omformulera till MCQ med fler alternativ:",
+      "Förslag: 'Vad innebär öppet köp?' A) Du får byta till annan vara B) Du får pengarna tillbaka C) Du får prisavdrag D) Du får reparation",
+      "Alternativt: Lägg till följdfråga för C/A: 'Förklara skillnaden mellan öppet köp och bytesrätt.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14681,7 +14828,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Viktig kunskap att rea-varor har samma skydd! Men Sant/Falskt = 50% gissning.",
+      "Omformulera: 'Vid vilka köp gäller konsumentköplagen?' A) Endast nya varor B) Varor köpta av företag C) Även rea-varor D) Bara varor över 500 kr",
+      "Följdfråga för C/A: 'Förklara vad som händer om du köper en reajacka som går sönder efter en vecka.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14698,7 +14849,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Sant/Falskt = 50% gissningschans. Frågan testar ansvarsgränser - förtydliga genom att lägga till alternativ.",
+      "Förslag på MCQ: 'Under vilka omständigheter ansvarar säljaren för fel på en vara?' A) Alla fel i 3 år B) Endast ursprungliga fel C) Endast om man har garanti D) Bara om varan var på rea",
+      "⚠️ Markerad som potentiell dublett till 682009 - kontrollera och rensa vid behov."
+    ],
     "warnings": [
       "Potentiell dublett** till 682009"
     ],
@@ -14717,7 +14872,12 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Frågan är för enkel - svara 'Falskt' är orimligt. Gör om till scenario:",
+      "Förslag: 'Du har reklamerat en vara skriftligt, men butiken hävdar att de aldrig fått den. Vad gör du?'",
+      "Lägg till E: 'Eleven kan förklara att man bör spara en kopia på reklamationen.'",
+      "Lägg till C: 'Eleven kan förklara varför bevisbördan gör det viktigt med skriftlig dokumentation.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14734,7 +14894,12 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Frågan är en självklarhet. Gör om till ett praktiskt scenario:",
+      "Förslag: 'Du tvättar en tröja i 60 grader trots att tvättrådet säger 30 grader. Den krymper. Vad gäller vid reklamation?'",
+      "E-kriterium: 'Eleven kan förklara att reklamationsrätten inte gäller om man orsakar felet själv genom vanvård eller felaktig användning.'",
+      "Koppla till kunskaper om skötselråd/tvättråd."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14797,7 +14962,13 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Excellent scenario! Dela upp bedömningen i E, C och A:",
+      "E: 'Eleven kan svara rätt på delfråga A (butiken har rätt att erbjuda lagning först).'",
+      "C: 'Eleven kan dessutom svara på delfråga B och C (om synlig lagning och återbetalning).'",
+      "A: 'Eleven kan förklara reklamationstider och bevisbörda enligt delfråga D.'",
+      "Ta bort kravet på 'alla rätt' för poäng (höjer reliabiliteten)."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14816,7 +14987,13 @@ const tasks = [
     "issues": [
       "E/C: Endast C"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Mycket bra praktisk uppgift! Skapa en tydlig progression för mejlet:",
+      "E: 'Eleven skriver att de vill reklamerar och beskriver felet på varan.'",
+      "C: 'Eleven inkluderar kvitto/foto och kontaktuppgifter i sitt mejl.'",
+      "A: 'Eleven skriver ett formellt och strukturerat mejl och refererar korrekt till sina rättigheter.'",
+      "Nuvarande C-krav på 'alla steg' är för stelt - dela upp poängen."
+    ],
     "warnings": [
       "Potentiell dublett** till ID 689836"
     ],
@@ -14856,7 +15033,11 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Dublett av 680880. Överväg att ta bort eller göra om helt.",
+      "Förslag: Byt ut Sant/Falskt mot ett scenario: 'Du råkar tappa mobilen i golvet och skärmen spricker. Gäller konsumentköplagen?'",
+      "Lägg till alternativ som förklarar skillnaden mellan ursprungligt fel och olyckshändelse."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14873,7 +15054,11 @@ const tasks = [
       "Bra scenario"
     ],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Dublett av 680885. Överväg att ta bort eller göra om till ett specifikt scenario.",
+      "Förslag: 'Du använder fel typ av batteri/laddare till en produkt och den går sönder. Gäller din reklamationsrätt?'",
+      "Koppla till elevens ansvar för att följa bruksanvisningar."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14888,7 +15073,12 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Viktig distinktion i HKK! Ersätt trasigt C-kriterium ('.') och förtydliga E-nivån:",
+      "E: 'Eleven förklarar skillnaden mellan oundvikligt matavfall (t.ex. skal) och matsvinn.'",
+      "C: 'Eleven ger dessutom konkreta exempel på hur matsvinn kan minskas (t.ex. rätt förvaring, ta tillvara rester).'",
+      "A: 'Eleven kan dessutom resonera om matsvinnets påverkan på både miljö och ekonomi.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -14910,7 +15100,12 @@ const tasks = [
     "issues": [
       "C/A kriterier: **\".\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Didaktiskt toppklass! Ersätt trasiga C/A-kriterier ('.') och bygg progression på H/E/M:",
+      "E: 'Eleven väljer ett klimatsmart alternativ och ger en enkel miljömotivering.'",
+      "C: 'Eleven förklarar valet genom att koppla till minst två perspektiv (Hälsa/Ekonomi/Miljö).'",
+      "A: 'Eleven väver samman argument från alla tre perspektiv och föreslår optimeringar (t.ex. byta ut sötpotatis mot vanlig potatis).'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -14958,7 +15153,12 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra scenario för att skilja på privatköp vs företagsköp! Skapa progression:",
+      "E: 'Eleven svarar rätt på om ångerrätt gäller (nej) och kvitto-frågan.'",
+      "C: 'Eleven förklarar att det är Köplagen som gäller vid privatköp och att det ger sämre skydd.'",
+      "A: 'Eleven kan resonera kring risker med privatköp och hur man skyddar sig (t.ex. med köpekontrakt).'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15036,7 +15236,11 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Denna uppgift är en provutvärdering ('Vad tycker du om provet?') och saknar ämnesinnehåll.",
+      "Rekommendation: Ta bort som bedömningsbart moment i dashboarden.",
+      "Ska ej ge poäng på E-nivå för att svara på hur svårt provet var."
+    ],
     "warnings": [
       "Innehåll: Provutvärdering?",
       "Kriterier: Konstigt"
@@ -15073,7 +15277,13 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A poäng"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra begreppsfrågor! Men kriterierna för E/C/A ligger alla på A-nivå. Separera dem:",
+      "E: 'Eleven beskriver skuldsanering, självrisk och hemförsäkring enkelt.'",
+      "C: 'Eleven förklarar begreppen mer ingående och ger exempel på när de blir aktuella.'",
+      "A: 'Eleven resonerar nyanserat om skuldsaneringsprocessen och försäkringars betydelse.'",
+      "Lägg till exempelsvar för att stötta bedömningen."
+    ],
     "warnings": [
       "Kriterier: Blandar nivåer i ett kriterium",
       "Trasiga kriterier"
@@ -15095,7 +15305,12 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Återigen en Ja/Nej-fråga med 50% gissningschans. Gör mer utmanande genom gränsdragning:",
+      "Förslag: 'Du köper begagnade kläder av en person på nätet som säljer hundratals plagg i veckan yrkesmässigt. Gäller ångerrätten?'",
+      "Alternativ: A) Ja, han räknas som företag B) Nej, han är en privatperson C) Endast om man betalar med Swish",
+      "Detta testar om eleven förstår att LAGEN ser till syftet med försäljningen, inte bara personens titel."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15115,7 +15330,12 @@ const tasks = [
       "Antal alternativ: **ENDAST 2** (Ja/Nej)",
       "50% gissning"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Bra test av 15%-regeln! Men Ja/Nej ger låg reliabilitet. Gör om till MCQ:",
+      "Förslag: 'Reparatören ger ett cirkapris på 1000 kr. Vad är det högsta han får ta betalt utan att kontakta dig?'",
+      "Alternativ: A) 1000 kr B) 1150 kr C) 1300 kr D) Precis hur mycket som helst",
+      "Skapa progression: E-nivå att veta ATT han får ta mer, C-nivå att veta HUR mycket (15%)."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15134,7 +15354,12 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ja/Nej-fråga med 50% gissningschans. Höj nivån genom att fråga efter vilken lag som FAKTISKT gäller.",
+      "Förslag: 'Vilken lag reglerar affären när du köper något av en kompis?'",
+      "Alternativ: A) Konsumentköplagen B) Köplagen C) Distansavtalslagen D) Skuldsaneringslagen",
+      "Skapa progression: E-nivå att veta ATT konsumentköplagen inte gäller, C-nivå att veta namnet på Köplagen."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15170,7 +15395,13 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Viktig näringsfråga! Skapa progression utifrån fibrernas fysiologiska effekter:",
+      "E: 'Eleven kan nämna en fördel med fiber (t.ex. ger bättre mättnadskänsla).'",
+      "C: 'Eleven kan förklara fibrernas roll för matsmältningen och blodsockerregleringen.'",
+      "A: 'Eleven kan resonera kring hur ett fiberrikt kostintag påverkar hälsan på lång sikt.'",
+      "Lägg till exempelsvar: 'Fibrer mättar bra, håller igång magen och gör att blodsockret stiger långsammare.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15228,7 +15459,13 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Frågan är för vag ('ordning på måltider'). Förtydliga om det syftar på måltidsrytm (frukost/lunch/middag).",
+      "Gör om från Ja/Nej till en scenariofråga för att höja reliabiliteten.",
+      "E: 'Eleven förklarar att en jämn måltidsrytm hjälper till att hålla energin uppe.'",
+      "C: 'Eleven förklarar hur måltidsrytmen påverkar blodsocker och koncentration.'",
+      "A: 'Eleven resonerar kring hur måltidsrytm förebygger sämre hälsoval och stabiliserar energin över dagen.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15245,7 +15482,13 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Viktig distinktion: Energi vs Näring. Men Ja/Nej ger låg reliabilitet.",
+      "Förslag: Introducera begreppet 'tomma kalorier' och be eleven förklara det.",
+      "E: 'Eleven förklarar att snabba kolhydrater ger mycket energi (kalorier) men ingen/lite näring.'",
+      "C: 'Eleven förklarar hur snabba kolhydrater påverkar blodsockret (snabb energi, snabbt hungrig).'",
+      "A: 'Eleven resonerar kring hur ett högt intag av tomma kalorier påverkar den totala hälsan.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15281,7 +15524,13 @@ const tasks = [
     "issues": [
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Kärnuppgift med stor potential! Skapa fullständig E-C-A matris för personlig matsedel:",
+      "E: 'Eleven planerar frukost, lunch och middag och ger en enkel motivering (t.ex. gröt mättar bra).'",
+      "C: 'Eleven visar samband mellan aktivitetsnivå och energival (t.ex. vid träning) samt miljöval.'",
+      "A: 'Eleven väver samman argument från hälsa, ekonomi och miljö och föreslår optimeringar.'",
+      "Lägg till exempelsvar som visar en balanserad tallrik för varje måltid."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15318,7 +15567,13 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Endast 2 alternativ med en mycket svag distraktor (makronäring).",
+      "Förslag: Lägg till fler alternativ med vitaminer för att testa distinktionen mineral/vitamin bättre.",
+      "Skapa progression (C/A): Be eleven förklara specifika mineralers funktion (t.ex. Järn = syretransport, Kalcium = skelett).",
+      "E: 'Eleven kan identifiera mineraler bland andra näringsämnen.'",
+      "C: 'Eleven kan dessutom förklara vad en specifik mineral gör i kroppen.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15356,7 +15611,12 @@ const tasks = [
     "issues": [
       "E/C/A: Saknar E"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Faktakunskap (begreppet 'essentiella') har placerats på A-nivå. Justera nivåerna:",
+      "E-nivå: 'Eleven känner till att proteiner bygger upp kroppen.'",
+      "C-nivå: Det nuvarande lucktexten (veta namnet 'essentiella' och siffran 20).",
+      "A-nivå: Be eleven resonera om hur man får i sig de essentiella aminosyrorna genom att kombinera olika proteinkällor (t.ex. vid vegetarisk kost)."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15371,7 +15631,13 @@ const tasks = [
     "ps": 2,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "Kriterierna är för vaga ('Enkelt-Utvecklat'). Förtydliga utifrån kroppens fysiologi:",
+      "E: 'Eleven nämner en funktion hos fett (t.ex. energi eller isolering).'",
+      "C: 'Eleven förklarar flera funktioner, t.ex. att fett behövs för att ta upp fettlösliga vitaminer (A, D, E, K).'",
+      "A: 'Eleven kan dessutom skilja på olika fetttyper (mättat/omättat) och deras påverkan på hälsan.'",
+      "Lägg till exempelsvar: 'Energi, skydd av inre organ, isolering och vitaminupptag.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15392,7 +15658,13 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Ja/Nej-fråga med 50% gissningschans. Utveckla till att handla om källor till järn:",
+      "Förslag: 'Vilken av följande är en särskilt bra källa till järn?' (Alternativ: Blodpudding, Gurka, Kycklingfilé, Äpple).",
+      "E: 'Eleven känner till att kött (och speciellt inälvsmat) innehåller mycket järn.'",
+      "C: 'Eleven kan ge exempel på flera olika järnkällor, även vegetabiliska.'",
+      "A: 'Eleven kan förklara hur upptaget av järn i kroppen kan underlättas (t.ex. med hjälpa av C-vitamin).'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15428,7 +15700,13 @@ const tasks = [
     "issues": [
       "Antal alternativ: **ENDAST 2**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "Väldigt ledande Ja/Nej-fråga. Gör om till en motiveringsfråga för att höja nivån:",
+      "Förslag: 'Ge två skäl till varför rekommendationen är att minska på mängden rött kött.'",
+      "E: 'Eleven ger ett enkelt skäl (t.ex. miljö eller hälsa).'",
+      "C: 'Eleven förklarar skälen mer ingående (t.ex. klimatpåverkan eller risken för sjukdomar).'",
+      "A: 'Eleven kan föra ett nyanserat resonemang om köttkonsumtionens konsekvenser för både kropp och miljö.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15466,7 +15744,10 @@ const tasks = [
     "issues": [
       "Kriterier: **\"E\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Skriv om E-kriteriet till: 'Eleven kan ange två sätt att planera sparande (t.ex. buffertsparande och målsparande) och förklara kortfattat vad minst ett av dem innebär.'",
+      "Lägg till C-kriterium: 'Eleven kan beskriva skillnaden mellan buffertsparande och målsparande samt ange när respektive sparform är lämplig.'"
+    ],
     "warnings": [
       "Läroboksref: \"Hkk boken\"",
       "Trasiga kriterier"
@@ -15487,7 +15768,12 @@ const tasks = [
       "Kriterier: **\"E\", \"C\", \"A\"** meningslösa",
       "Exempelsvar: Saknas"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Ersätt E-kriteriet med: 'Eleven kan förklara att gå i borgen innebär att ta på sig betalningsansvar om någon annan inte kan betala.'",
+      "Ersätt C-kriteriet med: 'Eleven kan ge exempel på situationer där borgen används (t.ex. hyreskontrakt) och förklara risker för borgensmannen.'",
+      "Ersätt A-kriteriet med: 'Eleven resonerar om när det kan vara motiverat att gå i borgen och vilka ekonomiska konsekvenser det kan få.'",
+      "Lägg till exempelsvar som visar förväntad kvalitet på respektive nivå."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15506,7 +15792,11 @@ const tasks = [
     "issues": [
       "Kriterier: **\"E/C/A\"** meningslösa"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Ersätt E-kriteriet med: 'Eleven kan förklara att utmätning innebär att Kronofogden tar tillgångar för att betala skuld.'",
+      "Ersätt C-kriteriet med: 'Eleven kan ge exempel på olika typer av tillgångar som kan utmätas (t.ex. lön, konto, lös egendom).'",
+      "Ersätt A-kriteriet med: 'Eleven resonerar om konsekvenser av utmätning och förklarar att grundläggande behov skyddas (beneficium).'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15525,7 +15815,11 @@ const tasks = [
     "issues": [
       "Kriterier: Ingen bedömning förutom \"bonus\""
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Uppgiften mäter metareflektion, inte specifik HKK-kunskap. Överväg att ta bort eller omformulera.",
+      "Om den behålls, formulera om till konkret ämnesinnehåll: 'Ge ett exempel på hur du kan använda kunskap om konsumenträttigheter i en vardagssituation.'",
+      "Ersätt 'bonus'-kriterier med: E: 'Ger ett exempel', C: 'Förklarar hur kunskapen kan användas', A: 'Resonerar om konsekvenser av att inte ha kunskapen.'"
+    ],
     "warnings": [
       "Fråga: Metareflektion, ej ämne",
       "Trasiga kriterier"
@@ -15567,7 +15861,12 @@ const tasks = [
       "Kriterier: \"Lärarens bedömning\"",
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Lägg till E-kriterium: 'Eleven kan förklara vad anorexi, bulimi och fetma är på ett enkelt sätt.'",
+      "Lägg till C-kriterium: 'Eleven kan beskriva symptom, orsaker eller konsekvenser för minst två av sjukdomarna.'",
+      "Ändra A-kriteriet till: 'Eleven resonerar om samband mellan livsstil, psykisk hälsa och kostrelaterade sjukdomar.'",
+      "Ersätt 'Lärarens bedömning' med konkreta exempelsvar för respektive nivå."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15585,7 +15884,11 @@ const tasks = [
       "Kriterier: Ej konkreta",
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Lägg till E-kriterium: 'Eleven kan beskriva vad diabetes är på ett enkelt sätt.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara skillnaden mellan typ 1 och typ 2 diabetes.'",
+      "Ändra A-kriteriet till: 'Eleven resonerar om samband mellan livsstil, kost och risken för typ 2 diabetes.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15606,7 +15909,11 @@ const tasks = [
       "E/C/A: Endast A",
       "Tomt/trasigt kriterium"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Uppgiften innehåller 21 delfrågor men helt utan kriterier (endast '.'). Skriv kriterier för respektive fråga.",
+      "Överväg att dela upp i flera mindre uppgifter för ökad reliabilitet.",
+      "Lägg till E: 'Eleven kan besvara minst 15 frågor korrekt.', C: 'Eleven kan dessutom förklara samband mellan frågor.', A: 'Eleven resonerar fördjupat om näringsmässiga aspekter.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15625,7 +15932,11 @@ const tasks = [
       "E/C-progression: Endast C",
       "Exempelsvar: Saknas"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Kriteriet är tomt ('.'). Ersätt med konkret beskrivning.",
+      "Lägg till E-kriterium: 'Eleven kan ange att kolhydrater ger energi.'",
+      "Ändra C-kriteriet till: 'Eleven kan förklara hur kolhydrater bryts ner till glukos och används av kroppen.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15645,7 +15956,12 @@ const tasks = [
       "Kriterier: **\".\"**",
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Kriteriet är tomt ('.'). Ersätt med konkret beskrivning.",
+      "Lägg till E-kriterium: 'Eleven kan ange att banan och mjölk ger långsammare och mer hållbar energi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara att bananen ger fibrer och näring medan läsk ger tom energi.'",
+      "Ändra A-kriteriet till: 'Eleven resonerar om skillnader mellan snabba och långsamma kolhydrater och deras påverkan på blodsocker.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15683,7 +15999,10 @@ const tasks = [
     "issues": [
       "Kriterier: **\".\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Kriteriet är tomt ('.'). Ersätt med: 'Eleven kan identifiera MSC-märkningen och förklara att den används för hållbart fiskad fisk.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara varför MSC-märkning är viktig för havsmiljön.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15719,7 +16038,10 @@ const tasks = [
     "issues": [
       "Kriterier: **\".\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Kriteriet är tomt ('.'). Ersätt med: 'Eleven kan förklara att en säsongsguide visar vilka produkter som är i säsong.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara varför det är klimatsmart att välja mat efter säsong.'"
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15738,7 +16060,12 @@ const tasks = [
     "issues": [
       "C/A kriterier: **\".\"**"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: C/A-kriterierna är tomma ('.'). Bra fråga med tre perspektiv!",
+      "Ersätt C-kriteriet med: 'Eleven kan förklara 2 av 3 perspektiv (hälsa, ekonomi, miljö) med enkla resonemang.'",
+      "Ersätt A-kriteriet med: 'Eleven kan förklara alla tre perspektiv och resonera om hur de hänger samman.'",
+      "Lägg till E-kriterium för progression."
+    ],
     "warnings": [],
     "notes": null
   },
@@ -15759,7 +16086,12 @@ const tasks = [
       "Kriterier: **\"......\"**",
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Bra scenario-fråga men helt utan kriterier ('......').",
+      "Lägg till E-kriterium: 'Eleven kan svara ja eller nej med enkel motivering.'",
+      "Lägg till C-kriterium: 'Eleven kan ange att köplagen inte gäller vid köp mellan privatpersoner.'",
+      "Lägg till/ändra A-kriteriet: 'Eleven resonerar om skillnader mellan köplagen och konsumentköplagen.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15778,7 +16110,10 @@ const tasks = [
     "issues": [
       "Kriterier: **\"....\"** meningslöst"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Kriteriet är tomt ('....'). Ersätt med: 'Eleven kan ange minst två alternativ vid reklamation (t.ex. återlämning, prisavdrag, reparation, omleverans).'",
+      "Lägg till exempelsvar: 'Omleverans, reparation, prisavdrag eller hävning.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15795,7 +16130,11 @@ const tasks = [
     "ps": 1,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Uppgiften saknar synliga issues men har trasiga kriterier enligt varning.",
+      "Lägg till E-kriterium och C-kriterium för progression.",
+      "Se över att A-kriteriet har konkret innehåll."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15815,7 +16154,13 @@ const tasks = [
       "Kriterier: **\"....\"**",
       "E/C/A: Endast A"
     ],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Intressant fråga om influencers historia men helt utan kriterier ('....').",
+      "Lägg till E-kriterium: 'Eleven kan ge ett exempel på personer som påverkat andras konsumtion före internet (t.ex. kändisar, kungar).'",
+      "Lägg till C-kriterium: 'Eleven kan förklara vad som menas med påståendet och ge historiska exempel.'",
+      "Ändra A-kriteriet: 'Eleven jämför historiska influencers med dagens och resonerar om likheter och skillnader.'",
+      "Lägg till exempelsvar."
+    ],
     "warnings": [
       "Exempelsvar: \"........\"",
       "Trasiga kriterier"
@@ -15833,7 +16178,10 @@ const tasks = [
     "ps": 1,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "🔴 KRITISKT: Dublett av uppgift 633714 - överväg att radera eller slå samman.",
+      "Om den behålls: Lägg till E/C-kriterier och konkret exempelsvar."
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
@@ -15850,7 +16198,11 @@ const tasks = [
     "ps": 1,
     "strengths": [],
     "issues": [],
-    "suggestions": [],
+    "suggestions": [
+      "⚠️ Uppgiften är ett informationsblock följt av en trivialfråga ('hem- och konsumentkunskap är kul').",
+      "🔴 KRITISKT: Omformulera till en reflektionsfråga om knivteknik: 'Beskriv skillnaden mellan att skiva, strimla och tärna.'",
+      "Lägg till E-kriterium: 'Eleven kan beskriva minst två av teknikerna.'"
+    ],
     "warnings": [
       "Trasiga kriterier"
     ],
