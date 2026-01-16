@@ -12888,7 +12888,8 @@ const tasks = [
     "suggestions": [
       "Ersätt E-kriteriet ('E beroende på hur ni förklarar') med: 'Eleven kan förklara att effektiv ränta inkluderar alla kostnader för ett lån.'",
       "Ersätt C-kriteriet (tomt) med: 'Eleven kan ge exempel på vad som ingår i effektiv ränta (t.ex. avi-avgifter, uppläggningsavgift).'",
-      "Lägg till A-kriterium: 'Eleven jämför nominell och effektiv ränta och resonerar om varför effektiv ränta är viktig att använda.'"
+      "Lägg till A-kriterium: 'Eleven jämför nominell och effektiv ränta och resonerar om varför effektiv ränta är viktig att använda.'",
+      "Lägg till exempelsvar: 'Effektiv ränta visar den verkliga kostnaden för ett lån eftersom den inkluderar alla avgifter, inte bara den nominella räntan. Till exempel kan ett lån ha 5% ränta men 6,5% effektiv ränta pga uppläggningsavgift och aviavgifter.'"
     ],
     "warnings": [
       "Trasiga kriterier"
@@ -12914,7 +12915,8 @@ const tasks = [
     "suggestions": [
       "Ersätt det tomma E-kriteriet med: 'Eleven kan ge minst 3 goda råd för hygien i köket (t.ex. tvätta händer, håll isär kött och grönsaker).'",
       "Lägg till C-kriterium: 'Eleven kan förklara varför råden är viktiga ur ett livsmedelssäkerhetsperspektiv.'",
-      "Ta bort sidreferensen 's.71' och förmulera exempelsvar som är självständigt."
+      "Lägg till A-kriterium: 'Eleven kan resonera om konsekvenserna av dålig hygien och koppla till bakterietillväxt och matförgiftning.'",
+      "Ersätt exempelsvaret (ta bort s.71-referens) med: 'Tre viktiga hygienhänger: Tvätta händerna före matlagning, använd olika skärbrädor för rått kött och grönsaker, och håll kylen under 4 grader. Detta förhindrar bakteriespridning.'"
     ],
     "warnings": [
       "Läroboksref: \"s.71\" — copyright-risk"
@@ -12935,7 +12937,9 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "⚠️ Frågetext saknas - kan inte ge konkreta kriterieförslag utan att se uppgiften.",
+      "När frågetext finns: Lägg till C-kriterium (fördjupad förklaring) och A-kriterium (koppling till konsekvenser/teori).",
+      "Lägg till exempelsvar när frågan är känd."
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -12954,7 +12958,9 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "⚠️ Frågetext saknas - kan inte ge konkreta kriterieförslag utan att se uppgiften.",
+      "När frågetext finns (Matlagning): Lägg till C-kriterium (t.ex. förklara tekniker eller val) och A-kriterium (resonera om hälsa/miljö/ekonomi).",
+      "Lägg till exempelsvar när frågan är känd."
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -12973,9 +12979,10 @@ const tasks = [
       "E/C/A: Endast A"
     ],
     "suggestions": [
-      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel på [frågans ämne].'",
-      "Lägg till C-kriterium: 'Eleven kan ge flera exempel och förklara samband.'",
-      "Se över att A-kriteriet beskriver välgrundade resonemang."
+      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel relaterat till ungas privatekonomi och dess betydelse.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan ekonomiska val och konsekvenser för privatekonomi.'",
+      "Se över att A-kriteriet kräver välgrundade resonemang om långsiktiga effekter eller kopplingar till hållbarhet/etik.",
+      "Lägg till exempelsvar när frågan är känd."
     ],
     "warnings": [],
     "notes": null
@@ -12996,7 +13003,9 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel relaterat till ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser av val.'",
+      "Se över att A-kriteriet kräver välgrundat resonemang om långsiktiga effekter."
     ],
     "warnings": [],
     "notes": null
@@ -13017,7 +13026,8 @@ const tasks = [
       "Endast C-nivå"
     ],
     "suggestions": [
-      "Lägg till E-nivå"
+      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel eller beskriva grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga konsekvenser eller etiska aspekter av ekonomiska val.'"
     ],
     "warnings": [],
     "notes": null
@@ -13061,7 +13071,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13082,7 +13093,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13103,7 +13115,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13222,7 +13235,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13241,7 +13255,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara varför [aspekten] är viktig för miljön eller hälsan.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga miljökonsekvenser av tvättvanor.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13262,7 +13277,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13283,7 +13299,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13304,7 +13321,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13351,7 +13369,8 @@ const tasks = [
       "Endast C-nivå"
     ],
     "suggestions": [
-      "Lägg till E-nivå"
+      "Lägg till E-kriterium: 'Eleven kan ge ett enkelt exempel relaterat till ungas privatekonomi.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga ekonomiska konsekvenser eller etiska aspekter.'"
     ],
     "warnings": [],
     "notes": null
@@ -13372,7 +13391,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13437,7 +13457,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13458,7 +13479,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13479,7 +13501,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13498,7 +13521,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13519,7 +13543,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13540,7 +13565,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13561,7 +13587,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge grundläggande beskrivning relaterad till frågan.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13582,7 +13609,8 @@ const tasks = [
       "Endast C-nivå"
     ],
     "suggestions": [
-      "Lägg till E-nivå"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga effekter på hälsan.'"
     ],
     "warnings": [],
     "notes": null
@@ -13651,7 +13679,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -13692,7 +13721,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara varför kategorierna skiljer sig åt.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om hälsoeffekter av olika val.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13709,7 +13739,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband eller orsaker.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13729,7 +13760,11 @@ const tasks = [
       "Exempelsvar: Saknas"
     ],
     "suggestions": [
-      "Förslag:"
+      "⚠️ TOMMA kriterier - kan inte bedömas. Återskapa med:",
+      "E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'",
+      "Lägg till exempelsvar.",
+      "Lägg till A-kriterium för kompletta progression."
     ],
     "warnings": [
       "Trasiga kriterier"
@@ -13815,7 +13850,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13834,7 +13870,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13853,7 +13890,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga ekonomiska konsekvenser.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13872,7 +13910,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband i hushållets ekonomi.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga ekonomiska konsekvenser för hushållet.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -13893,7 +13932,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -13917,7 +13957,8 @@ const tasks = [
       "E/C/A-progression: **ENDAST A** — saknar E och C"
     ],
     "suggestions": [
-      "Problem: Ingen E/C — hur bedöms elever som inte når A?"
+      "Lägg till E-kriterium: 'Eleven kan beskriva grundläggande steg i inkassoprocessen (t.ex. påminnelse, inkasso).'",
+      "Lägg till C-kriterium: 'Eleven kan förklara hela förloppet från obetald räkning till eventuella konsekvenser (kronofogden).'"
     ],
     "warnings": [],
     "notes": null
@@ -13934,7 +13975,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara vad miljömärkningarna betyder och varför de är viktiga.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om miljöpåverkan av olika val utifrån märkningarna.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14063,7 +14105,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Saknar E-nivå - lägg till E-kriterium för grundläggande förståelse."
+      "Lägg till E-kriterium: 'Eleven kan planera en enkel måltid med grundläggande näringsinnehåll.'",
+      "Lägg till A-kriterium: 'Eleven kan planera måltider och resonera om näringsbalans, hälsa och eventuellt miljöaspekter.'"
     ],
     "warnings": [],
     "notes": null
@@ -14082,7 +14125,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan måltidsval och näringsbehov.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter av måltidsvalen.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14250,7 +14294,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan livsmedelsval och en balanserad måltid.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om måltidsvalen ur hälso-, miljö- eller ekonomiperspektiv.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14270,7 +14315,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Bra E/C-progression! Överväg att lägga till A-kriterium för fördjupad analys."
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter och föreslå välgrundade förbättringar.'",
+      "Överväg att lägga till exempelsvar som visar skillnad mellan E/C/A-nivåer."
     ],
     "warnings": [],
     "notes": null
@@ -14291,7 +14337,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter (t.ex. reklamationsrätt, ångerrätt).'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14312,7 +14359,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14355,7 +14403,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14396,7 +14445,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14459,7 +14509,8 @@ const tasks = [
       "E/C/A: Endast C"
     ],
     "suggestions": [
-      "Lägg till E-kriterium och A-kriterium för progression."
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter och föreslå förbättringar.'"
     ],
     "warnings": [],
     "notes": null
@@ -14480,7 +14531,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14501,7 +14553,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter (t.ex. reklamationsrätt, ångerrätt).'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -14518,7 +14571,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara när och varför olika redskap används.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om fördelar/nackdelar med olika redskap och föreslå alternativ.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14602,7 +14656,8 @@ const tasks = [
       "Endast C-nivå"
     ],
     "suggestions": [
-      "Lägg till E-nivå"
+      "Lägg till E-kriterium: 'Eleven kan beskriva grundläggande aspekter av hushållets ekonomi.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om hushållets ekonomiska val och deras konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -14623,7 +14678,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -14663,7 +14719,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara matlagningsprocessen och varför olika steg är viktiga.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om olika tekniker och föreslå förbättringar.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14680,7 +14737,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband i hushållets ekonomi.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga ekonomiska konsekvenser för hushållet.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14746,7 +14804,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan ge exempel på grundläggande aspekter av ungas privatekonomi.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara ekonomiska samband eller konsekvenser.'"
     ],
     "warnings": [],
     "notes": null
@@ -14810,7 +14869,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och relatera dem till vardagssituationer.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om konsumenträttigheter i komplexa situationer och föreslå lösningar.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -14919,7 +14979,8 @@ const tasks = [
       "Endast C-nivå"
     ],
     "suggestions": [
-      "Lägg till E-nivå"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om konsumentskydd i olika situationer.'"
     ],
     "warnings": [],
     "notes": null
@@ -14940,7 +15001,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -15013,7 +15075,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och relatera dem till vardagssituationer.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om konsumenträttigheter i komplexa situationer.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15178,7 +15241,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -15199,7 +15263,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -15220,7 +15285,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande konsumenträttigheter.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara konsumenträttigheter och när de gäller.'"
     ],
     "warnings": [],
     "notes": null
@@ -15259,7 +15325,8 @@ const tasks = [
     "strengths": [],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara när och varför olika redskap används.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om fördelar/nackdelar med olika redskap.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15377,7 +15444,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15421,7 +15489,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan nämna grundläggande fakta om mat och hälsa.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'"
     ],
     "warnings": [],
     "notes": null
@@ -15506,7 +15575,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15591,7 +15661,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara samband mellan mat och hälsa.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om långsiktiga hälsoeffekter.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15682,7 +15753,8 @@ const tasks = [
     ],
     "issues": [],
     "suggestions": [
-      "Överväg C/A-progression för djupare bedömning"
+      "Lägg till C-kriterium: 'Eleven kan förklara bakprocessen och varför vissa steg är viktiga.'",
+      "Lägg till A-kriterium: 'Eleven kan resonera om hur olika faktorer påverkar bakresultatet och föreslå anpassningar.'"
     ],
     "warnings": [],
     "notes": "E-only uppgift"
@@ -15726,7 +15798,8 @@ const tasks = [
       "Endast A-nivå, saknar E/C"
     ],
     "suggestions": [
-      "Lägg till E- och C-kriterier"
+      "Lägg till E-kriterium: 'Eleven kan beskriva grundläggande matlagningsprocesser.'",
+      "Lägg till C-kriterium: 'Eleven kan förklara matlagningsprocessen och varför olika steg är viktiga.'"
     ],
     "warnings": [],
     "notes": null
