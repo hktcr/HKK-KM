@@ -27,7 +27,8 @@ staticrypt "$SCRIPT_DIR/index.html" \
     -o "$SCRIPT_DIR/index.html" \
     --template-title "HKK Dashboard — Logga in" \
     --template-instructions "Ange lösenord för att komma åt HKK-dashboarden" \
-    --template-button "Logga in"
+    --template-button "Logga in" \
+    --directory .
 
 echo "📤 Pushar till GitHub..."
 cd "$SCRIPT_DIR"
